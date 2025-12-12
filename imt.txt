@@ -1,0 +1,36 @@
+########
+Here the things that can be used while building this blogging website
+
+--> mongoose,Mongodb,nextAuth,tailwindcss,shadcn,
+--> cloudinary for storing the images in the cloudinary,
+--> zod as types checker
+
+
+
+#####-- For Tommorrow(22/09/2025) ----####
+--> install react-hook-form using shadcn(done)
+--> Build the SignIn and SignUp page(done except signIn Page)
+--> create the likeUnlike route,commentOnBlog route(done)
+
+
+
+######## For tommorrow(23/09/2025) #####
+--> create a file while the shareable link should generate
+--> build the the sign-in page
+--> build the profile Page
+
+
+######### For tommorow(27/09/2025) #######
+
+  starting the frontend things
+  Insperation (daily.dev)
+--> build the search blogs api(important)(done)
+--> build the homepage (using schadcn)(not done)
+
+
+########### For tommorrow(28/09/20205) ########
+
+--> Starting the frontend part
+     -> choosing the color for homepage []
+     -> buil the sidebar []
+     -> think about how to upload the images [] (try to use next-cloudinary);
